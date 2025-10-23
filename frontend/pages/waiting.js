@@ -1,0 +1,1 @@
+export default function Waiting(){ return <div style={{maxWidth:600, margin:'40px auto'}}><h2>Waiting for approval</h2><p>Your payment is under review. The admin will activate your subscription after verification.</p></div> }
